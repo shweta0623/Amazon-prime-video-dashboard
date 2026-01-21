@@ -101,7 +101,7 @@ The goal is to transform raw streaming data into **clear, actionable business in
 ---
 
 ##   Dashboard Image 
-   https://github.com/shweta0623/Amazon-prime-video-dashboard/blob/main/Screenshot%202026-01-21%20144145.png
+   ![](https://github.com/shweta0623/Amazon-prime-video-dashboard/blob/main/Screenshot%202026-01-21%20144145.png)
 
 ---
 
