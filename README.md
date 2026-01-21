@@ -100,5 +100,28 @@ The goal is to transform raw streaming data into **clear, actionable business in
 
 ---
 
-##    Dashboard Image 
-    
+##   Dashboard Image 
+   https://github.com/shweta0623/Amazon-prime-video-dashboard/blob/main/Screenshot%202026-01-21%20144145.png
+
+---
+
+## ⭐ Future Enhancements
+- Add trend forecasting using Python integration
+- Implement advanced DAX measures for deeper insights
+- Automate dataset refresh
+- Include content performance metrics (ratings, popularity)
+- Deploy dashboard using Power BI Service
+
+---
+
+## 👩‍💻 Author
+
+Shweta Kashyap
+Data Analyst | Power BI Developer | Data Visualization Enthusiast
+
+---
+
+## 📬 Contact
+- LinkedIn: http://linkedin.com/in/shweta-kashyap-7629ab36a
+- GitHub: https://github.com/shweta0623
+- Email: shwetashweta82069@gmail.com
