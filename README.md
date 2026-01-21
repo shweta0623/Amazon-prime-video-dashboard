@@ -97,3 +97,8 @@ The goal is to transform raw streaming data into **clear, actionable business in
 1. Clone this repository  
    ```bash
    git clone https://github.com/shweta0623/amazon-prime-video-dashboard.git
+
+---
+
+##    Dashboard Image 
+    
