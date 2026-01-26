@@ -59,7 +59,6 @@ The goal is to transform raw streaming data into **clear, actionable business in
 ---
 
 ## 🛠 Amenities & Property Features
-*(Mapped to content attributes in this project)*  
 - Content type (Movie / TV Show)
 - Ratings classification (13+, 16+, 18+, etc.)
 - Genre combinations and diversity
@@ -76,7 +75,6 @@ The goal is to transform raw streaming data into **clear, actionable business in
 ---
 
 ## 🤖 Machine Learning Predictions
-*(Future scope / conceptual extension)*  
 - Predict popular genres based on historical trends
 - Forecast content growth by year
 - Classification of content success using ratings and genres
